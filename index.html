@@ -1,0 +1,355 @@
+<!DOCTYPE html>
+<html lang="fr" data-theme="light">
+<head>
+  <meta charset="UTF-8"/>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Creatif Digit — Let's Build Together.</title>
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="styles.css"/>
+</head>
+<body>
+
+<!-- LOADER  -->
+<div id="loader">
+  <img src="logo.png" alt="Créatif Digit" class="logo-img"/>
+  <div id="loader-bar"></div>
+  <div id="loader-txt">Chargement...</div>
+</div>
+
+<!--  THEME TOGGLE  -->
+<button id="theme-toggle" aria-label="Changer de thème">
+  <!-- Icône Soleil (mode dark → cliquer → light) -->
+  <svg id="icon-sun" width="22" height="22" viewBox="0 0 24 24" fill="none">
+    <circle cx="12" cy="12" r="5" stroke="#000" stroke-width="2"/>
+    <line x1="12" y1="2"  x2="12" y2="4"  stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="12" y1="20" x2="12" y2="22" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="2"  y1="12" x2="4"  y2="12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="20" y1="12" x2="22" y2="12" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="4.22"  y1="4.22"  x2="5.64"  y2="5.64"  stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="4.22"  y1="19.78" x2="5.64"  y2="18.36" stroke="#000" stroke-width="2" stroke-linecap="round"/>
+    <line x1="18.36" y1="5.64"  x2="19.78" y2="4.22"  stroke="#000" stroke-width="2" stroke-linecap="round"/>
+  </svg>
+  <!-- Icône Lune (mode light → cliquer → dark) -->
+  <svg id="icon-moon" width="20" height="20" viewBox="0 0 24 24" fill="none">
+    <path d="M21 12.79A9 9 0 1 1 11.21 3a7 7 0 0 0 9.79 9.79z"
+          stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+  </svg>
+</button>
+
+<!-- ══════════════════ NAV ══════════════════ -->
+<nav id="nav">
+  <a href="#hero" class="nav-logo">
+    <img src="logo.png" alt="Créatif Digit" class="logo-img"/>
+  </a>
+  <ul class="nav-links">
+    <li><a href="#services">Services</a></li>
+    <li><a href="#process">Processus</a></li>
+    <li><a href="#portfolio">Portfolio</a></li>
+    <li><a href="#impact">Impact</a></li>
+  </ul>
+  <a href="https://wa.me/243859446550?text=Bonjour%20!%20%F0%9F%91%8B%20Je%20souhaite%20d%C3%A9marrer%20un%20projet%20avec%20Cr%C3%A9atif%20Digit.%20Pouvez-vous%20me%20contacter%20%3F"
+     target="_blank" rel="noopener noreferrer"
+     class="btn-primary nav-cta">Démarrer</a>
+  <button class="hamburger" id="hamburger">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- HERO -->
+<section id="hero">
+  <div class="hero-bg"></div>
+  <div class="hero-grid"></div>
+  <div class="hero-content">
+    <div class="hero-badge">
+      <span class="hero-badge-dot"></span>
+      Agence  de création digitale 
+    </div>
+    <h1 class="hero-title">
+      Créatif<br>
+      <span class="dim">Digit<span id="typed-cursor">_</span></span>
+    </h1>
+    <p class="hero-sub">Technology. Créativity. Communication.</p>
+    <div class="hero-actions">
+      <a href="https://wa.me/243859446550?text=Bonjour%20!%20%F0%9F%91%8B%20Je%20souhaite%20d%C3%A9marrer%20un%20projet%20avec%20Cr%C3%A9atif%20Digit.%20Pouvez-vous%20me%20contacter%20%3F"
+         target="_blank" rel="noopener noreferrer"
+         class="btn-primary">Démarrer un projet</a>
+      <a href="#services" class="btn-ghost">
+        Nos services
+        <svg width="16" height="16" viewBox="0 0 16 16" fill="none">
+          <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor"
+                stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </a>
+    </div>
+  </div>
+  <div class="hero-scroll">
+    <span>Scroll</span>
+    <div class="scroll-line"></div>
+  </div>
+</section>
+
+<!-- ══════════════════ SERVICES ══════════════════ -->
+<section id="services">
+  <div class="services-header">
+    <p class="section-label reveal">Ce que nous faisons</p>
+    <h2 class="section-title reveal reveal-delay-1">Des solutions<br><em>sans compromis.</em></h2>
+  </div>
+  <div class="services-grid">
+    <div class="service-card reveal">
+      <div class="service-icon">◻</div>
+      <div class="service-name">Création de sites web</div>
+      <p class="service-desc">Sites vitrines, e-commerce et applications web pensés pour convertir et impressionner.</p>
+      <div class="service-arrow">↗</div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-icon">◈</div>
+      <div class="service-name">Applications mobiles</div>
+      <p class="service-desc">iOS & Android — des apps fluides, performantes et mémorables pour vos utilisateurs.</p>
+      <div class="service-arrow">↗</div>
+    </div>
+    <div class="service-card reveal reveal-delay-2">
+      <div class="service-icon">◉</div>
+      <div class="service-name">Branding & design</div>
+      <p class="service-desc">Identités visuelles fortes, cohérentes et durables qui racontent votre histoire.</p>
+      <div class="service-arrow">↗</div>
+    </div>
+    <div class="service-card reveal">
+      <div class="service-icon">◐</div>
+      <div class="service-name">Marketing digital</div>
+      <p class="service-desc">Stratégies SEO, social media et paid media axées sur la croissance mesurable.</p>
+      <div class="service-arrow">↗</div>
+    </div>
+    <div class="service-card reveal reveal-delay-1">
+      <div class="service-icon">⬡</div>
+      <div class="service-name">Automatisation & IA</div>
+      <p class="service-desc">Intégrations intelligentes et workflows automatisés pour scaler votre activité.</p>
+      <div class="service-arrow">↗</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PROCESSUS ══════════════════ -->
+<section id="process">
+  <div class="process-inner">
+    <div>
+      <p class="section-label reveal">Notre méthode</p>
+      <h2 class="section-title reveal reveal-delay-1" style="margin-bottom:60px;">
+        Un processus<br><em>éprouvé.</em>
+      </h2>
+      <div class="process-steps">
+        <div class="process-step active" data-step="1">
+          <div class="process-step-num">01</div>
+          <div class="process-step-body">
+            <h3>Comprendre</h3>
+            <p>Immersion totale dans votre univers, vos objectifs et votre audience cible. On écoute avant de créer.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step="2">
+          <div class="process-step-num">02</div>
+          <div class="process-step-body">
+            <h3>Construire</h3>
+            <p>Design, développement et itérations rapides. On livre vite, on teste, on améliore en continu.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step="3">
+          <div class="process-step-num">03</div>
+          <div class="process-step-body">
+            <h3>Lancer</h3>
+            <p>Déploiement soigné, QA rigoureux, et lancement orchestré pour un maximum d'impact dès le jour 1.</p>
+          </div>
+        </div>
+        <div class="process-step" data-step="4">
+          <div class="process-step-num">04</div>
+          <div class="process-step-body">
+            <h3>Optimiser</h3>
+            <p>Analyse des données, tests A/B et itérations pour pousser les performances au maximum.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div>
+      <div class="process-visual">
+        <div>
+          <div class="process-big-num" id="processBigNum">01</div>
+          <div class="process-big-label" id="processBigLabel">Comprendre</div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ PORTFOLIO ══════════════════ -->
+<section id="portfolio">
+  <div class="portfolio-header">
+    <div>
+      <p class="section-label reveal">Nos réalisations</p>
+      <h2 class="section-title reveal reveal-delay-1">Work.</h2>
+    </div>
+    <a href="https://wa.me/243859446550?text=Bonjour%20!%20%F0%9F%91%8B%20Je%20souhaite%20voir%20plus%20de%20r%C3%A9alisations%20de%20Cr%C3%A9atif%20Digit."
+       target="_blank" rel="noopener noreferrer"
+       class="portfolio-link reveal">Voir tous les projets ↗</a>
+  </div>
+  <div class="portfolio-grid">
+    <div class="portfolio-item">
+      <div class="portfolio-img" style="aspect-ratio:21/9;">
+        <svg width="240" viewBox="0 0 240 70" fill="none" style="opacity:.08">
+          <rect x="0" y="20" width="70" height="50" rx="6" fill="currentColor"/>
+          <rect x="80" y="0" width="160" height="70" rx="6" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="portfolio-overlay">
+        <div class="portfolio-cat">E-Learning · 2024</div>
+        <div class="portfolio-title">Market Edge — Plateforme de formation de trading</div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <div class="portfolio-img">
+        <svg width="100" viewBox="0 0 100 100" fill="none" style="opacity:.08">
+          <circle cx="50" cy="50" r="44" stroke="currentColor" stroke-width="4"/>
+          <circle cx="50" cy="50" r="22" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="portfolio-overlay">
+        <div class="portfolio-cat">Branding · 2024</div>
+        <div class="portfolio-title">Orbit — Identité de marque</div>
+      </div>
+    </div>
+    <div class="portfolio-item">
+      <div class="portfolio-img">
+        <svg width="60" viewBox="0 0 60 100" fill="none" style="opacity:.08">
+          <rect x="4" y="0" width="52" height="100" rx="10" stroke="currentColor" stroke-width="4"/>
+          <rect x="18" y="14" width="24" height="5"  rx="2.5" fill="currentColor"/>
+          <rect x="14" y="26" width="32" height="3"  rx="1.5" fill="currentColor"/>
+          <rect x="14" y="36" width="26" height="3"  rx="1.5" fill="currentColor"/>
+        </svg>
+      </div>
+      <div class="portfolio-overlay">
+        <div class="portfolio-cat">Application · 2025</div>
+        <div class="portfolio-title">Triko — Site e-commerce</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ IMPACT ══════════════════ -->
+<section id="impact">
+  <h2 class="impact-title reveal">
+    Des chiffres qui<br>
+    <em style="color:var(--bg3);font-style:normal;">parlent d'eux-mêmes.</em>
+  </h2>
+  <div class="impact-grid">
+    <div class="impact-card reveal">
+      <div class="impact-num"><span class="count" data-target="50">0</span><span class="plus">+</span></div>
+      <div class="impact-label">Projets livrés</div>
+    </div>
+    <div class="impact-card reveal reveal-delay-1">
+      <div class="impact-num"><span class="count" data-target="70">0</span><span class="plus">+</span></div>
+      <div class="impact-label">Clients satisfaits</div>
+    </div>
+    <div class="impact-card reveal reveal-delay-2">
+      <div class="impact-num"><span class="count" data-target="98">0</span><span class="plus">%</span></div>
+      <div class="impact-label">Taux de satisfaction</div>
+    </div>
+  </div>
+</section>
+
+<!-- ══════════════════ CTA FINAL ══════════════════ -->
+<section id="cta">
+  <p class="cta-label reveal">Prêt à créer quelque chose d'exceptionnel ?</p>
+  <h2 class="cta-title reveal reveal-delay-1">
+    Let's Build<br><span>Together.</span>
+  </h2>
+  <a href="https://wa.me/243859446550?text=Bonjour%20!%20%F0%9F%91%8B%20Je%20souhaite%20voir%20plus%20de%20r%C3%A9alisations%20de%20Cr%C3%A9atif%20Digit."
+       target="_blank" rel="noopener noreferrer"
+     class="btn-primary reveal reveal-delay-2">Lancer mon projet →</a>
+</section>
+
+<!-- ══════════════════ FOOTER ══════════════════ -->
+<footer>
+  <div class="footer-brand">
+    <img src="logo.png" alt="Créatif Digit" class="logo-img" style="height:50px;"/>
+    <span class="footer-copy">© 2026 Créatif Digit. Tous droits réservés.</span>
+  </div>
+  <div class="footer-links">
+    <a href="#">Instagram</a>
+    <a href="#">LinkedIn</a>
+    <a href="#">Dribbble</a>
+    <a href="https://wa.me/243859446550" target="_blank" rel="noopener noreferrer">Contact</a>
+  </div>
+</footer>
+
+<!-- ══════════════════ SCRIPTS ══════════════════ -->
+<script>
+  /* ── LOADER ── */
+  window.addEventListener('load', () => {
+    setTimeout(() => {
+      const l = document.getElementById('loader');
+      l.style.opacity = '0';
+      setTimeout(() => l.style.display = 'none', 800);
+    }, 2100);
+  });
+
+  /* ── THEME TOGGLE ── */
+  const html = document.documentElement;
+  let theme = 'light';
+  document.getElementById('theme-toggle').addEventListener('click', () => {
+    theme = theme === 'light' ? 'dark' : 'light';
+    html.setAttribute('data-theme', theme);
+  });
+
+  /* ── NAV SCROLL ── */
+  const nav = document.getElementById('nav');
+  window.addEventListener('scroll', () => {
+    nav.classList.toggle('scrolled', window.scrollY > 60);
+  });
+
+  /* ── REVEAL ON SCROLL ── */
+  const revObs = new IntersectionObserver(entries => {
+    entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
+  }, { threshold: .12 });
+  document.querySelectorAll('.reveal').forEach(r => revObs.observe(r));
+
+  /* ── PROCESS STEPS ── */
+  const steps = document.querySelectorAll('.process-step');
+  const bigNum   = document.getElementById('processBigNum');
+  const bigLabel = document.getElementById('processBigLabel');
+  const labels   = ['Comprendre', 'Construire', 'Lancer', 'Optimiser'];
+  const stepObs  = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) {
+        steps.forEach(s => s.classList.remove('active'));
+        e.target.classList.add('active');
+        const n = e.target.dataset.step;
+        bigNum.textContent   = '0' + n;
+        bigLabel.textContent = labels[n - 1];
+      }
+    });
+  }, { threshold: .5, rootMargin: '-100px 0px' });
+  steps.forEach(s => stepObs.observe(s));
+
+  /* ── COUNT UP ── */
+  function countUp(el) {
+    const target = +el.dataset.target;
+    const step   = Math.max(10, 1600 / target);
+    let c = 0;
+    const t = setInterval(() => {
+      c++;
+      el.textContent = c;
+      if (c >= target) clearInterval(t);
+    }, step);
+  }
+  const countObs = new IntersectionObserver(entries => {
+    entries.forEach(e => {
+      if (e.isIntersecting) { countUp(e.target); countObs.unobserve(e.target); }
+    });
+  }, { threshold: .5 });
+  document.querySelectorAll('.count').forEach(c => countObs.observe(c));
+
+  /* ── TYPED CURSOR ── */
+  const tc = document.getElementById('typed-cursor');
+  if (tc) setInterval(() => tc.style.opacity = tc.style.opacity === '0' ? '1' : '0', 530);
+</script>
+
+</body>
+</html>
